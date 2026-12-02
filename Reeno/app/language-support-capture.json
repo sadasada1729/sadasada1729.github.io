@@ -1,0 +1,32 @@
+{
+  "captured_on": "2026-12-02",
+  "source_repository": "sadasada1729/call-ai",
+  "source_commit": "0b6f5727ff816053daa3dfab702ce9e75117eae2",
+  "source_screen": "src/Sources/Sources/AppFeature/Presentations/Call/InProgress/CallInProgressScreen.swift",
+  "source_screen_blob": "132d071f6e8a0c2a3fa78d1a116f19eabf84db5c",
+  "capture_script": "assets/influencer-kit/source/capture-guide.py",
+  "capture_options": "--locales ja en --only language-support",
+  "device": "iPhone 17 Pro",
+  "runtime": "iOS 26.5",
+  "method": "Native simulator screenshots of the current app view with offline sample fixtures. No live calls, user data, or backend access. Temporary capture source changes restored.",
+  "image_processing": "None; byte-for-byte copies of simulator captures.",
+  "display_time": "21:30",
+  "background": "night",
+  "appearance": "dark",
+  "files": [
+    {
+      "file": "jp/images/language-support.png",
+      "locale": "ja",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "503126c338bdf99b1441d3915dd56adb7ccdbf3d5bd72c938258cd620c2020a2"
+    },
+    {
+      "file": "en/images/language-support.png",
+      "locale": "en",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "b62d076d42ddaebab18d1d79c6ba23ba01dfa46a61bf43e402942d7c0e317ab7"
+    }
+  ]
+}
